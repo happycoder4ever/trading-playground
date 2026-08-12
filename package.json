@@ -1,0 +1,11 @@
+{
+  "name": "trading-playground",
+  "private": true,
+  "scripts": {
+    "dev:backend": "bash scripts/start-backend.sh",
+    "dev:frontend": "bash scripts/start-frontend.sh",
+    "test:backend": "cd backend && .venv/Scripts/python -m pytest -q",
+    "infra:up": "docker compose -f docker/docker-compose.yml up -d",
+    "infra:down": "docker compose -f docker/docker-compose.yml down"
+  }
+}
